@@ -1,0 +1,2 @@
+# SolrCloudCollectionInfo
+SolrCloudのコレクション情報一覧画面
